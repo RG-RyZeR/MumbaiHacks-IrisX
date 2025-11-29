@@ -1,0 +1,46 @@
+[plugin:vite:react-babel] /home/runner/workspace/Misinformation-AI/client/src/components/SearchHistory.tsx: Unexpected token, expected "," (110:40)
+  111 |
+/home/runner/workspace/Misinformation-AI/client/src/components/SearchHistory.tsx:110:40
+108|  }
+109|  
+110|  export { SearchHistoryItem, addToHistory: exposeAddToHistory };
+   |                                          ^
+111|
+    at constructor (/home/runner/workspace/Misinformation-AI/node_modules/@babel/parser/lib/index.js:367:19)
+    at TypeScriptParserMixin.raise (/home/runner/workspace/Misinformation-AI/node_modules/@babel/parser/lib/index.js:6624:19)
+    at TypeScriptParserMixin.unexpected (/home/runner/workspace/Misinformation-AI/node_modules/@babel/parser/lib/index.js:6644:16)
+    at TypeScriptParserMixin.expect (/home/runner/workspace/Misinformation-AI/node_modules/@babel/parser/lib/index.js:6924:12)
+    at TypeScriptParserMixin.parseExportSpecifiers (/home/runner/workspace/Misinformation-AI/node_modules/@babel/parser/lib/index.js:14167:14)
+    at TypeScriptParserMixin.maybeParseExportNamedSpecifiers (/home/runner/workspace/Misinformation-AI/node_modules/@babel/parser/lib/index.js:13948:37)
+    at TypeScriptParserMixin.parseExport (/home/runner/workspace/Misinformation-AI/node_modules/@babel/parser/lib/index.js:13873:32)
+    at TypeScriptParserMixin.parseExport (/home/runner/workspace/Misinformation-AI/node_modules/@babel/parser/lib/index.js:9446:20)
+    at TypeScriptParserMixin.parseStatementContent (/home/runner/workspace/Misinformation-AI/node_modules/@babel/parser/lib/index.js:12954:27)
+    at TypeScriptParserMixin.parseStatementContent (/home/runner/workspace/Misinformation-AI/node_modules/@babel/parser/lib/index.js:9569:18)
+    at TypeScriptParserMixin.parseStatementLike (/home/runner/workspace/Misinformation-AI/node_modules/@babel/parser/lib/index.js:12843:17)
+    at TypeScriptParserMixin.parseModuleItem (/home/runner/workspace/Misinformation-AI/node_modules/@babel/parser/lib/index.js:12820:17)
+    at TypeScriptParserMixin.parseBlockOrModuleBlockBody (/home/runner/workspace/Misinformation-AI/node_modules/@babel/parser/lib/index.js:13392:36)
+    at TypeScriptParserMixin.parseBlockBody (/home/runner/workspace/Misinformation-AI/node_modules/@babel/parser/lib/index.js:13385:10)
+    at TypeScriptParserMixin.parseProgram (/home/runner/workspace/Misinformation-AI/node_modules/@babel/parser/lib/index.js:12698:10)
+    at TypeScriptParserMixin.parseTopLevel (/home/runner/workspace/Misinformation-AI/node_modules/@babel/parser/lib/index.js:12688:25)
+    at TypeScriptParserMixin.parse (/home/runner/workspace/Misinformation-AI/node_modules/@babel/parser/lib/index.js:14568:25)
+    at TypeScriptParserMixin.parse (/home/runner/workspace/Misinformation-AI/node_modules/@babel/parser/lib/index.js:10183:18)
+    at parse (/home/runner/workspace/Misinformation-AI/node_modules/@babel/parser/lib/index.js:14602:38)
+    at parser (/home/runner/workspace/Misinformation-AI/node_modules/@babel/core/lib/parser/index.js:41:34)
+    at parser.next (<anonymous>)
+    at normalizeFile (/home/runner/workspace/Misinformation-AI/node_modules/@babel/core/lib/transformation/normalize-file.js:64:37)
+    at normalizeFile.next (<anonymous>)
+    at run (/home/runner/workspace/Misinformation-AI/node_modules/@babel/core/lib/transformation/index.js:22:50)
+    at run.next (<anonymous>)
+    at transform (/home/runner/workspace/Misinformation-AI/node_modules/@babel/core/lib/transform.js:22:33)
+    at transform.next (<anonymous>)
+    at step (/home/runner/workspace/Misinformation-AI/node_modules/gensync/index.js:261:32)
+    at /home/runner/workspace/Misinformation-AI/node_modules/gensync/index.js:273:13
+    at async.call.result.err.err (/home/runner/workspace/Misinformation-AI/node_modules/gensync/index.js:223:11)
+    at /home/runner/workspace/Misinformation-AI/node_modules/gensync/index.js:189:28
+    at /home/runner/workspace/Misinformation-AI/node_modules/@babel/core/lib/gensync-utils/async.js:67:7
+    at /home/runner/workspace/Misinformation-AI/node_modules/gensync/index.js:113:33
+    at step (/home/runner/workspace/Misinformation-AI/node_modules/gensync/index.js:287:14)
+    at /home/runner/workspace/Misinformation-AI/node_modules/gensync/index.js:273:13
+    at async.call.result.err.err (/home/runner/workspace/Misinformation-AI/node_modules/gensync/index.js:223:11
+Click outside, press Esc key, or fix the code to dismiss.
+You can also disable this overlay by setting server.hmr.overlay to false in vite.config.ts.
